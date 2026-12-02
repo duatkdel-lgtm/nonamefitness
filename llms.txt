@@ -27,7 +27,6 @@
 ## 주요 페이지
 - [센터 소개](https://nonamefitness.co.kr/about/)
 - [가격안내](https://nonamefitness.co.kr/price/)
-- [트레이너 소개](https://nonamefitness.co.kr/trainers/)
 - [프리미엄 PT](https://nonamefitness.co.kr/premium-pt/)
 - [무제한 PT](https://nonamefitness.co.kr/unlimited-pt/)
 - [스피닝](https://nonamefitness.co.kr/spinning/)
