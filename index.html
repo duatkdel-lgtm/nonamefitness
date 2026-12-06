@@ -1099,9 +1099,21 @@
         transform: translateY(-2px);
         transition: all 0.3s ease;
       }
+      /* 첫 화면(제목·숫자 칸)이 보이는 동안은 숨김 — 좁은 폰에서 숫자 칸을 덮던 것(나래 12/6). 숫자 칸을 지나면 나타남 */
+      #kakaoShareFloat, #naverBookingFloat { transition: opacity .25s ease, transform .25s ease; }
+      .float-hide { opacity: 0 !important; pointer-events: none !important; transform: translateY(12px) !important; }
     </style>
-    <button id="kakaoShareFloat" onclick="shareKakao()">💬 카카오톡 공유</button>
-    <a id="naverBookingFloat" href="https://naver.me/xuMjKn40" target="_blank">📅 네이버 예약</a>
+    <button id="kakaoShareFloat" class="float-hide" onclick="shareKakao()">💬 카카오톡 공유</button>
+    <a id="naverBookingFloat" class="float-hide" href="https://naver.me/xuMjKn40" target="_blank">📅 네이버 예약</a>
+    <script>
+      (function () {
+        var btns = [document.getElementById('kakaoShareFloat'), document.getElementById('naverBookingFloat')].filter(Boolean);
+        var set = function (hide) { btns.forEach(function (b) { b.classList.toggle('float-hide', hide); }); };
+        var stats = document.querySelector('.hero-stats') || document.querySelector('.hero');
+        if (!stats || !('IntersectionObserver' in window)) { set(false); return; }
+        new IntersectionObserver(function (es) { var e = es[0]; set(e.isIntersecting || e.boundingClientRect.top > 0); }).observe(stats);
+      })();
+    </script>
 
     <script src="/js/telegram.js?v=20260629"></script>
     <script src="/js/main.js?v=20260629"></script>

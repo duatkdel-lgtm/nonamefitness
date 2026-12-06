@@ -2191,6 +2191,14 @@ ul {
     }
 }
 
+/* 키 낮은 가로 화면(높이 500 이하): 첫 줄이 머리줄 아래에서 시작하게, 제목 한 단계 작게 — 나래 12/6 */
+@media (max-height: 500px) {
+    .hero-content { padding-top: calc(var(--nav-h, 86px) + 16px); padding-bottom: 24px; }
+    .hero-title-line { font-size: clamp(26px, 5vw, 44px); }
+    .hero h1 { margin-bottom: 16px; }
+    .hero-subtitle { margin-bottom: 24px; }
+}
+
 /* 위 메뉴 10칸이 한 줄에 안 들어가는 폭(1024 이하에서 글자가 한 자씩 끊김)은 접는 메뉴로 — 누리 12/6 캡처 */
 @media (max-width: 1100px) {
     .nav-menu {
