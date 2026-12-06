@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>오시는 길 · 노네임피트니스</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<link rel="stylesheet" href="/talk/webview.css">
+<script src="/talk/webview.js"></script>
+<script async src="https://talk.naver.com/static/js/talk/sdk/webview.js"></script>
+</head>
+<body>
+<main class="wrap" id="app">
+  <div class="t1" id="title"></div>
+  <div class="s1" id="sub"></div>
+  <img class="map" id="map" alt="">
+  <div id="ways"></div>
+  <div id="photosBox" hidden>
+    <div class="sec">이렇게 생겼어요</div>
+    <div class="photos" id="photos"></div>
+  </div>
+  <div class="sec">운영 시간</div>
+  <div class="card"><div class="hours" id="hours"></div></div>
+  <div class="card"><div class="chips" id="chips" style="margin:0"></div></div>
+  <div class="card addr"><p id="addr"></p></div>
+  <p class="foot" id="foot"></p>
+</main>
+<div class="bottom" id="closeBar" hidden><button id="closeBtn" type="button">닫기</button></div>
+
+<!-- menu.json 을 못 읽을 때 쓰는 같은 값(webview.location). 고치면 scripts/check-naver-talk-menu.mjs --pages 로 대조 -->
+<script type="application/json" id="fallback">{"title":"GS프레시 건물 3층","sub":"늘푸른1길 18-11","map":{"src":"/talk/img/map-tall.jpg","alt":"약도: 동서대로 버스 정류장(뒤에 한국전력) → 늘푸른2길 → 1층 GS프레시 건물 3층 노네임"},"ways":[{"icon":"버스","title":"버스","html":"\u003cb>'한국전력공사 천안지사'\u003c/b> 정류장에서 걸어서 2분이에요."},{"icon":"차","title":"자동차","html":"내비에 \u003cb>'노네임피트니스'\u003c/b> 또는 \u003cb>'늘푸른1길 18-11'\u003c/b>을 찍어 주세요."},{"icon":"!","title":"내비에 '영재사관학교'로 나와요","html":"같은 건물이 맞아요. 그대로 오시면 돼요.","warn":true},{"icon":"P","title":"주차 무료","html":"넉넉해요."},{"icon":"3F","title":"건물","html":"1층이 \u003cb>GS프레시\u003c/b> 편의점인 건물 3층이에요. 동서대로 정류장에서 늘푸른2길 쪽으로 올라오세요."}],"photos":[],"hours":[{"label":"평일","value":"06:00 ~ 24:00"},{"label":"주말","value":"08:00 ~ 22:00"},{"label":"공휴일","value":"08:00 ~ 22:00"}],"chips":["주차 무료","샤워실","락커","200평 헬스장","스피닝 전용실"],"address":"충남 천안시 서북구 늘푸른1길 18-11, 3층","foot":"길찾기·전화는 이 창을 닫으면 바로 위 단추에 있어요"}</script>
+<script>
+(function () {
+  var N = window.NNTalk, e = N.esc
+  function render(d) {
+    if (!d) return
+    document.getElementById('title').textContent = d.title
+    document.getElementById('sub').textContent = d.sub || ''
+    var m = document.getElementById('map')
+    if (d.map && d.map.src) { m.src = d.map.src; m.alt = d.map.alt || '' } else m.remove()
+    document.getElementById('ways').innerHTML = (d.ways || []).map(function (w) {
+      return '<div class="card way' + (w.warn ? ' warn' : '') + '"><div class="ic">' + e(w.icon) + '</div><div><div class="k">' +
+        e(w.title) + '</div><p>' + N.rich(w.html) + '</p></div></div>'
+    }).join('')
+    // 실사진이 있을 때만 사진 칸을 보인다
+    var ph = (d.photos || []).filter(function (p) { return p && p.src })
+    if (ph.length) {
+      document.getElementById('photos').innerHTML = ph.map(function (p) { return '<img src="' + e(p.src) + '" alt="' + e(p.alt || '') + '">' }).join('')
+      document.getElementById('photosBox').hidden = false
+    }
+    document.getElementById('hours').innerHTML = (d.hours || []).map(function (h) { return '<span>' + e(h.label) + '</span><b>' + e(h.value) + '</b>' }).join('')
+    document.getElementById('chips').innerHTML = (d.chips || []).map(function (c) { return '<span>' + e(c) + '</span>' }).join('')
+    document.getElementById('addr').textContent = d.address || ''
+    document.getElementById('foot').textContent = d.foot || ''
+  }
+  N.load('location').then(render)
+})()
+</script>
+</body></html>

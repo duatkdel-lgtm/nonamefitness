@@ -8,6 +8,7 @@
     }
   },
   "greeting": {
+    "myTrainerLine": "",
     "compositeList": [
       {
         "title": "어서오세요, 천안두정점입니다",
@@ -341,6 +342,7 @@
   "webview": {
     "price": {
       "asOf": "2026년 12월 기준",
+      "myTrainerLine": "",
       "gym": {
         "sub": "200평 헬스장 자유 이용",
         "items": [
