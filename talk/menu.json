@@ -8,11 +8,11 @@
     }
   },
   "greeting": {
-    "myTrainerLine": "",
+    "myTrainerLine": "혼자 운동하는 날도 기록은 마이트레이너 앱에 남아요",
     "compositeList": [
       {
         "title": "어서오세요, 천안두정점입니다",
-        "description": "아래에서 가격·시간표·오시는 길을 바로 보세요\n처음이시면 무료 PT 50분부터 받아 보세요",
+        "description": "처음이면 AI 체형분석 + PT 50분 무료로 받아 보세요\n아래에서 헬스 가격과 시간표를 보시고, 궁금한 건 상담 시간(매일 09~22시)에 바로 답드릴게요",
         "image": {
           "imageUrl": "https://nonamefitness.co.kr/talk/img/greeting.jpg",
           "ready": false
@@ -24,8 +24,16 @@
         {
           "type": "TEXT",
           "data": {
-            "title": "가격표",
+            "title": "헬스 가격표",
             "code": "PRICE"
+          }
+        },
+        {
+          "type": "LINK",
+          "data": {
+            "title": "무료 PT 신청",
+            "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+            "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
           }
         },
         {
@@ -36,11 +44,10 @@
           }
         },
         {
-          "type": "LINK",
+          "type": "TEXT",
           "data": {
-            "title": "무료 PT 예약",
-            "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
-            "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+            "title": "스피닝 시간표",
+            "code": "SPIN"
           }
         },
         {
@@ -48,13 +55,6 @@
           "data": {
             "title": "오시는 길",
             "code": "LOCATION"
-          }
-        },
-        {
-          "type": "TEXT",
-          "data": {
-            "title": "스피닝 시간표",
-            "code": "SPIN"
           }
         }
       ]
@@ -65,7 +65,7 @@
       "compositeList": [
         {
           "title": "노네임피트니스 가격표",
-          "description": "헬스·스피닝·PT 가격을 한눈에\n자세히 보기를 눌러 보세요",
+          "description": "헬스·PT·스피닝 가격을 한눈에\n자세히 보기를 눌러 보세요",
           "image": {
             "imageUrl": "https://nonamefitness.co.kr/talk/img/price.jpg",
             "ready": false
@@ -94,7 +94,7 @@
             {
               "type": "LINK",
               "data": {
-                "title": "무료 PT 예약",
+                "title": "무료 PT 신청",
                 "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
                 "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
               }
@@ -116,7 +116,7 @@
             {
               "type": "LINK",
               "data": {
-                "title": "무료 PT 예약",
+                "title": "무료 PT 신청",
                 "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
                 "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
               }
@@ -150,7 +150,7 @@
             {
               "type": "LINK",
               "data": {
-                "title": "무료 PT 예약",
+                "title": "무료 PT 신청",
                 "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
                 "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
               }
@@ -202,7 +202,7 @@
             {
               "type": "LINK",
               "data": {
-                "title": "무료 PT 예약",
+                "title": "무료 PT 신청",
                 "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
                 "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
               }
@@ -228,7 +228,7 @@
             {
               "type": "LINK",
               "data": {
-                "title": "무료 PT 예약",
+                "title": "무료 PT 신청",
                 "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
                 "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
               }
@@ -246,7 +246,7 @@
             {
               "type": "LINK",
               "data": {
-                "title": "무료 PT 예약",
+                "title": "무료 PT 신청",
                 "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
                 "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
               }
@@ -342,7 +342,7 @@
   "webview": {
     "price": {
       "asOf": "2026년 12월 기준",
-      "myTrainerLine": "",
+      "myTrainerLine": "혼자 운동하는 날도 기록은 마이트레이너 앱에. 앱은 nonamefitness.co.kr/app 에서 받아요",
       "gym": {
         "sub": "200평 헬스장 자유 이용",
         "items": [
@@ -565,8 +565,16 @@
     {
       "type": "TEXT",
       "data": {
-        "title": "가격표",
+        "title": "헬스 가격표",
         "code": "PRICE"
+      }
+    },
+    {
+      "type": "LINK",
+      "data": {
+        "title": "무료 PT 신청",
+        "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+        "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
       }
     },
     {
@@ -574,14 +582,6 @@
       "data": {
         "title": "12월 이벤트",
         "code": "EVENT"
-      }
-    },
-    {
-      "type": "LINK",
-      "data": {
-        "title": "무료 PT 예약",
-        "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
-        "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
       }
     },
     {
