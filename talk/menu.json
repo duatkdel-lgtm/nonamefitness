@@ -1,0 +1,595 @@
+{
+  "version": "2026-12-06",
+  "options": {
+    "telButtons": false,
+    "consultHours": {
+      "start": 9,
+      "end": 22
+    }
+  },
+  "greeting": {
+    "myTrainerLine": "혼자 운동하는 날도 기록은 마이트레이너 앱에 남아요",
+    "compositeList": [
+      {
+        "title": "어서오세요, 천안두정점입니다",
+        "description": "처음이면 AI 체형분석 + PT 50분 무료로 받아 보세요\n아래에서 헬스 가격과 시간표를 보시고, 궁금한 건 상담 시간(매일 09~22시)에 바로 답드릴게요",
+        "image": {
+          "imageUrl": "https://nonamefitness.co.kr/talk/img/greeting.jpg",
+          "ready": false
+        }
+      }
+    ],
+    "quickReply": {
+      "buttonList": [
+        {
+          "type": "TEXT",
+          "data": {
+            "title": "헬스 가격표",
+            "code": "PRICE"
+          }
+        },
+        {
+          "type": "LINK",
+          "data": {
+            "title": "무료 PT 신청",
+            "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+            "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+          }
+        },
+        {
+          "type": "TEXT",
+          "data": {
+            "title": "이달혜택",
+            "code": "EVENT"
+          }
+        },
+        {
+          "type": "TEXT",
+          "data": {
+            "title": "스피닝 시간표",
+            "code": "SPIN"
+          }
+        },
+        {
+          "type": "TEXT",
+          "data": {
+            "title": "오시는 길",
+            "code": "LOCATION"
+          }
+        }
+      ]
+    }
+  },
+  "codes": {
+    "PRICE": {
+      "compositeList": [
+        {
+          "title": "노네임피트니스 가격표",
+          "description": "헬스·PT·스피닝 가격을 한눈에\n자세히 보기를 눌러 보세요",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/price.jpg",
+            "ready": false
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "자세히 보기",
+                "url": "https://nonamefitness.co.kr/talk/price/",
+                "mobileUrl": "https://nonamefitness.co.kr/talk/price/",
+                "mobileTarget": "webview",
+                "mobileTargetAttr": {
+                  "webviewTitle": "노네임 가격표",
+                  "webviewHeight": 85
+                }
+              }
+            },
+            {
+              "type": "TEXT",
+              "data": {
+                "title": "스피닝 시간표",
+                "code": "SPIN"
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "무료 PT 신청",
+                "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+                "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "EVENT": {
+      "compositeList": [
+        {
+          "title": "헬스 + PT 10회\n12월 31일까지",
+          "description": "3개월 438,900원 · 6개월 548,900원\n12개월 658,900원",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/event-1.jpg",
+            "ready": false
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "무료 PT 신청",
+                "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+                "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "전화 상담",
+                "url": "tel:0415579291",
+                "mobileUrl": "tel:0415579291"
+              }
+            }
+          ]
+        },
+        {
+          "title": "새해다짐 헬스\n12월 31일까지",
+          "description": "1개월 55,000원 · 3개월 154,000원\n6개월 286,000원 · 6+6개월 363,000원",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/event-2.jpg",
+            "ready": false
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "전화 상담",
+                "url": "tel:0415579291",
+                "mobileUrl": "tel:0415579291"
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "무료 PT 신청",
+                "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+                "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+              }
+            }
+          ]
+        },
+        {
+          "title": "새해다짐 스피닝\n12월 31일까지",
+          "description": "1개월 132,000원 · 3개월 330,000원\n6개월 528,000원",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/event-3.jpg",
+            "ready": false
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "스피닝 상담 예약",
+                "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/6557423",
+                "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/6557423"
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "전화 상담",
+                "url": "tel:0415579291",
+                "mobileUrl": "tel:0415579291"
+              }
+            }
+          ]
+        },
+        {
+          "title": "수험생·대학생\n12월 31일까지",
+          "description": "헬스 3개월 132,000원\n스피닝 3개월 297,000원\n수험표·학생증을 가져와 주세요",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/event-4.jpg",
+            "ready": false
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "전화 상담",
+                "url": "tel:0415579291",
+                "mobileUrl": "tel:0415579291"
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "무료 PT 신청",
+                "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+                "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+              }
+            }
+          ]
+        },
+        {
+          "title": "바디프로필 패키지\n12월 31일까지",
+          "description": "PT 50회 + 스튜디오 촬영\n2,748,900원",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/event-5.jpg",
+            "ready": false
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "전화 상담",
+                "url": "tel:0415579291",
+                "mobileUrl": "tel:0415579291"
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "무료 PT 신청",
+                "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+                "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+              }
+            }
+          ]
+        },
+        {
+          "title": "근육 지키는 PT 10회\n12월 31일까지",
+          "description": "PT 10회 330,000원\n헬스 회원권은 따로예요",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/event-6.jpg",
+            "ready": false
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "무료 PT 신청",
+                "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+                "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "전화 상담",
+                "url": "tel:0415579291",
+                "mobileUrl": "tel:0415579291"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "SPIN": {
+      "compositeList": [
+        {
+          "title": "스피닝 시간표",
+          "description": "평일 10:00 · 월수금 19:30 · 화목 20:00\n50분 · 20명 정원 · 미리 예약 권장",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/spin.jpg",
+            "ready": false
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "스피닝 상담 예약",
+                "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/6557423",
+                "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/6557423"
+              }
+            },
+            {
+              "type": "TEXT",
+              "data": {
+                "title": "가격표 보기",
+                "code": "PRICE"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "LOCATION": {
+      "compositeList": [
+        {
+          "title": "GS프레시 건물 3층",
+          "description": "1층이 GS프레시 편의점인 건물이에요.\n내비에 '영재사관학교'로 나와도 같아요.",
+          "image": {
+            "imageUrl": "https://nonamefitness.co.kr/talk/img/map.jpg",
+            "ready": true
+          },
+          "buttonList": [
+            {
+              "type": "LINK",
+              "data": {
+                "title": "자세히 보기",
+                "url": "https://nonamefitness.co.kr/talk/location/",
+                "mobileUrl": "https://nonamefitness.co.kr/talk/location/",
+                "mobileTarget": "webview",
+                "mobileTargetAttr": {
+                  "webviewTitle": "오시는 길",
+                  "webviewHeight": 80
+                }
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "네이버 지도 길찾기",
+                "url": "https://m.place.naver.com/place/1949630624/location",
+                "mobileUrl": "https://m.place.naver.com/place/1949630624/location"
+              }
+            },
+            {
+              "type": "LINK",
+              "data": {
+                "title": "전화하기",
+                "url": "tel:0415579291",
+                "mobileUrl": "tel:0415579291"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "offHours": {
+    "text": "상담 시간에 직원이 답드려요. 급하시면 041-557-9291"
+  },
+  "webview": {
+    "price": {
+      "asOf": "2026년 12월 기준",
+      "myTrainerLine": "혼자 운동하는 날도 기록은 마이트레이너 앱에. 앱은 nonamefitness.co.kr/app 에서 받아요",
+      "gym": {
+        "sub": "200평 헬스장 자유 이용",
+        "items": [
+          {
+            "label": "1개월",
+            "price": null
+          },
+          {
+            "label": "3개월",
+            "price": null,
+            "months": 3
+          },
+          {
+            "label": "6개월",
+            "price": null,
+            "months": 6
+          },
+          {
+            "label": "12개월",
+            "price": null,
+            "months": 12,
+            "best": true
+          }
+        ],
+        "note": "운동복·락커는 고르는 분만 따로 내요. '운동복·락커·홀딩' 탭에서 볼 수 있어요."
+      },
+      "spin": {
+        "sub": "50분 · 20명 정원 · 스피닝 전용실",
+        "items": [
+          {
+            "label": "1개월",
+            "price": null
+          },
+          {
+            "label": "3개월",
+            "detail": "홀딩 10일",
+            "price": null,
+            "best": true
+          },
+          {
+            "label": "6개월",
+            "detail": "홀딩 20일",
+            "price": null
+          }
+        ],
+        "schedule": [
+          {
+            "time": "오전 10:00",
+            "days": "월 화 수 목 금"
+          },
+          {
+            "time": "저녁 19:30",
+            "days": "월 수 금"
+          },
+          {
+            "time": "저녁 20:00",
+            "days": "화 목"
+          }
+        ],
+        "note": "자리가 20개라 미리 예약하시는 게 좋아요."
+      },
+      "pt": {
+        "sub": "1:1 · 체형 분석부터 시작해요",
+        "items": [
+          {
+            "label": "체험 1회",
+            "detail": "헬스권 2일 포함",
+            "price": null
+          },
+          {
+            "label": "8회",
+            "detail": "헬스권 40일 · 홀딩 10일",
+            "price": null,
+            "sessions": 8
+          },
+          {
+            "label": "20회",
+            "detail": "헬스권 90일 · 홀딩 20일",
+            "price": null,
+            "sessions": 20,
+            "best": true
+          },
+          {
+            "label": "30회",
+            "detail": "헬스권 120일 · 홀딩 25일",
+            "price": null,
+            "sessions": 30
+          },
+          {
+            "label": "50회",
+            "detail": "헬스권 240일 · 홀딩 30일",
+            "price": null,
+            "sessions": 50
+          }
+        ]
+      },
+      "unlimited": {
+        "sub": "정해진 시간에 매일 1:1 코칭",
+        "items": [
+          {
+            "label": "1개월",
+            "price": null
+          },
+          {
+            "label": "3개월",
+            "price": null,
+            "best": true
+          },
+          {
+            "label": "6개월",
+            "price": null
+          }
+        ],
+        "gymNote": "무제한 PT는 헬스 회원권을 따로 등록해요",
+        "gymItems": [
+          {
+            "label": "1개월",
+            "price": null
+          },
+          {
+            "label": "3개월",
+            "price": null
+          },
+          {
+            "label": "6개월",
+            "price": null
+          }
+        ]
+      },
+      "extras": {
+        "items": [
+          {
+            "label": "운동복",
+            "price": null,
+            "perMonth": true
+          },
+          {
+            "label": "락커",
+            "price": null,
+            "perMonth": true
+          }
+        ],
+        "holding": [
+          {
+            "label": "스피닝",
+            "value": "3개월 10일",
+            "detail": "6개월 20일"
+          },
+          {
+            "label": "프리미엄 PT",
+            "value": "8회 10일",
+            "detail": "20회 20일 · 30회 25일 · 50회 30일"
+          }
+        ]
+      },
+      "foot": "이번 달 이벤트는 채팅창 아래 '12월 이벤트'에서 볼 수 있어요"
+    },
+    "location": {
+      "title": "GS프레시 건물 3층",
+      "sub": "늘푸른1길 18-11",
+      "map": {
+        "src": "/talk/img/map-tall.jpg",
+        "alt": "약도: 동서대로 버스 정류장(뒤에 한국전력) → 늘푸른2길 → 1층 GS프레시 건물 3층 노네임"
+      },
+      "ways": [
+        {
+          "icon": "버스",
+          "title": "버스",
+          "html": "<b>'한국전력공사 천안지사'</b> 정류장에서 걸어서 2분이에요."
+        },
+        {
+          "icon": "차",
+          "title": "자동차",
+          "html": "내비에 <b>'노네임피트니스'</b> 또는 <b>'늘푸른1길 18-11'</b>을 찍어 주세요."
+        },
+        {
+          "icon": "!",
+          "title": "내비에 '영재사관학교'로 나와요",
+          "html": "같은 건물이 맞아요. 그대로 오시면 돼요.",
+          "warn": true
+        },
+        {
+          "icon": "P",
+          "title": "주차 무료",
+          "html": "넉넉해요."
+        },
+        {
+          "icon": "3F",
+          "title": "건물",
+          "html": "1층이 <b>GS프레시</b> 편의점인 건물 3층이에요. 동서대로 정류장에서 늘푸른2길 쪽으로 올라오세요."
+        }
+      ],
+      "photos": [],
+      "hours": [
+        {
+          "label": "평일",
+          "value": "06:00 ~ 24:00"
+        },
+        {
+          "label": "주말",
+          "value": "08:00 ~ 22:00"
+        },
+        {
+          "label": "공휴일",
+          "value": "08:00 ~ 22:00"
+        }
+      ],
+      "chips": [
+        "주차 무료",
+        "샤워실",
+        "락커",
+        "200평 헬스장",
+        "스피닝 전용실"
+      ],
+      "address": "충남 천안시 서북구 늘푸른1길 18-11, 3층",
+      "foot": "길찾기·전화는 이 창을 닫으면 바로 위 단추에 있어요"
+    }
+  },
+  "persistentMenu": [
+    {
+      "type": "TEXT",
+      "data": {
+        "title": "헬스 가격표",
+        "code": "PRICE"
+      }
+    },
+    {
+      "type": "LINK",
+      "data": {
+        "title": "무료 PT 신청",
+        "url": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238",
+        "mobileUrl": "https://m.booking.naver.com/booking/6/bizes/163929/items/7631238"
+      }
+    },
+    {
+      "type": "TEXT",
+      "data": {
+        "title": "12월 이벤트",
+        "code": "EVENT"
+      }
+    },
+    {
+      "type": "TEXT",
+      "data": {
+        "title": "오시는 길·이용시간",
+        "code": "LOCATION"
+      }
+    }
+  ]
+}
