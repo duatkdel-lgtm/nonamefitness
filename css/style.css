@@ -2191,6 +2191,36 @@ ul {
     }
 }
 
+/* 위 메뉴 10칸이 한 줄에 안 들어가는 폭(1024 이하에서 글자가 한 자씩 끊김)은 접는 메뉴로 — 누리 12/6 캡처 */
+@media (max-width: 1100px) {
+    .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        height: 100vh;
+        background: #111111;
+        flex-direction: column;
+        padding: 100px 40px;
+        gap: 8px;
+        transition: var(--transition);
+        box-shadow: -10px 0 30px rgba(0,0,0,0.5);
+        overflow-y: auto;
+    }
+    .nav-menu.active { right: 0; }
+    .nav-link { font-size: 18px; padding: 12px 0; white-space: nowrap; }
+    .nav-cta { display: none; }
+    .nav-menu-booking { display: list-item; }
+    .nav-menu-booking .nav-link {
+        background: linear-gradient(135deg, #03C75A, #02b351) !important;
+        color: #fff !important;
+        border-radius: 25px;
+        text-align: center;
+        margin-top: 10px;
+    }
+    .hamburger { display: flex; }
+}
+
 @media (max-width: 768px) {
     html {
         scroll-padding-top: 70px;
