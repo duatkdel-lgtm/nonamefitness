@@ -1326,6 +1326,10 @@ document.getElementById('partnerModal').addEventListener('click',function(e){if(
     <div class="event-popup sd-popup">
         <div class="dec-slider" id="decSlider">
             <a href="/news/december/" onclick="trackDecPopupClick()"><img src="/images/dec-cover-sq.jpg" alt="노네임피트니스 12월 이벤트" width="1080" height="1080"></a>
+            <a href="/news/december/#pt" onclick="trackDecPopupClick()"><img src="/images/dec26-pt.jpg" alt="PT 패키지 헬스 3개월+PT 10회 438,900원, 6개월+PT 10회 548,900원, 12개월+PT 10회 658,900원 · 12/31까지" width="1080" height="1350" loading="lazy"></a>
+            <a href="/news/december/#student" onclick="trackDecPopupClick()"><img src="/images/dec26-student.jpg" alt="수험생·대학생 헬스 3개월 132,000원, 스피닝 3개월 297,000원 · 12/31까지" width="1080" height="1350" loading="lazy"></a>
+            <a href="/news/december/#gym" onclick="trackDecPopupClick()"><img src="/images/dec26-gym.jpg" alt="새해다짐 헬스 1개월 55,000원, 3개월 154,000원, 6개월 286,000원, 6+6개월 363,000원 · 12/31까지" width="1080" height="1350" loading="lazy"></a>
+            <a href="/news/december/#spinning" onclick="trackDecPopupClick()"><img src="/images/dec26-spinning.jpg" alt="새해다짐 스피닝 1개월 132,000원, 3개월 330,000원, 6개월 528,000원 · 12/31까지" width="1080" height="1350" loading="lazy"></a>
         </div>
         <div class="dec-dots" id="decDots"></div>
         <a href="/news/december/" class="sd-popup-cta dec-cta" onclick="trackDecPopupClick()">12월 메인 이벤트 · 12/31까지 · 자세히 보기 →</a>
@@ -1449,7 +1453,7 @@ document.getElementById('partnerModal').addEventListener('click',function(e){if(
 .sd-popup-cta:hover { background: #ffd43b; }
 .dec-slider { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; line-height:0; background:#C8102E; }
 .dec-slider::-webkit-scrollbar { display:none; }
-.dec-slider a { flex:0 0 100%; scroll-snap-align:start; }
+.dec-slider a { flex:0 0 100%; scroll-snap-align:start; display:flex; align-items:center; }
 .dec-slider img { width:100%; height:auto; display:block; max-height:calc(100vh - 200px); object-fit:contain; }
 .dec-dots { display:flex; justify-content:center; gap:6px; padding:10px 0; background:#C8102E; }
 .dec-dots button { width:8px; height:8px; border-radius:50%; border:0; padding:0; background:rgba(255,255,255,.45); cursor:pointer; }
