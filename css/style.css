@@ -612,7 +612,8 @@ ul {
 
 .hero-title-line {
     display: block;
-    font-size: clamp(36px, 7vw, 72px);
+    font-size: clamp(30px, 6.4vw, 66px);
+    word-break: keep-all;
     font-weight: 900;
     line-height: 1.15;
     letter-spacing: -2px;
